@@ -3,3 +3,7 @@ main = "telegram_webproxy.js"
 compatibility_date = "2026-05-01"
 workers_dev = true
 preview_urls = false
+
+# Values live in the Worker's runtime secrets, not in Git or the build environment.
+[secrets]
+required = ["SECRET", "BOOT"]
