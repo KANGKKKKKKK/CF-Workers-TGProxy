@@ -1,0 +1,5 @@
+name = "tg-webproxy"
+main = "telegram_webproxy.js"
+compatibility_date = "2026-05-01"
+workers_dev = true
+preview_urls = false
